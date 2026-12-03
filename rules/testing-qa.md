@@ -65,7 +65,7 @@ Before committing or pushing any code changes, all 8 test suites must pass:
    ```bash
    agi-integrate test
    ```
-   Verifies JSON-RPC 2.0 stdio communication, `initialize`, `ping`, and registration of all 19 tools:
+   Verifies JSON-RPC 2.0 stdio communication, `initialize`, `ping`, and registration of all 20 tools:
    - `memory_recall`
    - `memory_recall_deep`
    - `memory_semantic_index`
